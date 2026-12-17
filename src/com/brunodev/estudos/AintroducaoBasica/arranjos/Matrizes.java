@@ -7,7 +7,7 @@ public class Matrizes {
         int dias[][] = new int[3][3];
 
         for (int i = 0; i < dias.length; i++) {
-            for (int k = 0; k < dias.length; k++) {
+            for (int k = 0; k < dias[i].length; k++) {
                 dias[i][k] = 10;
             }
         }
@@ -19,6 +19,9 @@ public class Matrizes {
             }
             System.out.println();
         }
+
+//        dias.length → quantidade de linhas.
+//        dias[i].length → quantidade de elementos da linha atual. Acessa a linha e a quantidade de colunas que ela possui.
 
         //
         System.out.println("Utilizando foreach");
