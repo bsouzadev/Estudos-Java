@@ -64,5 +64,11 @@ public class Relacionais {
         System.out.println(contador2++); //printa primeiro, e depois encrementa.
         System.out.println(++contador2); //encrementa primeiro, e depois printa.
 
+
+//      - Incremento isolado: contador++ e ++contador produzem o mesmo efeito: incrementam a variável em 1.
+//      - Dentro de uma expressão: aí existe diferença!
+//      - contador++: utiliza o valor antigo e depois incrementa.
+//      - ++contador: incrementa primeiro e utiliza o valor novo.
+//        Uma expressão é qualquer pedaço válido de código que, ao ser avaliado, produz (ou devolve) um valor — do tipo primitivo (como int, boolean, double) ou de referência (um objeto).
    }
 }
