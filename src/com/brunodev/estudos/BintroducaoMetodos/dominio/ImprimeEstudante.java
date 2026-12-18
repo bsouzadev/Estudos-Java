@@ -2,12 +2,12 @@ package com.brunodev.estudos.BintroducaoMetodos.dominio;
 
 public class ImprimeEstudante {
 
-    /*
-     * Primitivos → copia o valor
-     * Objetos → copia a referência
+    /* Em java só existe passagem por valor, mas depende de qual tipo de valor é passado (primitivo ou objeto).
+     * Primitivos → cópia do valor
+     * Objetos → cópia da referência
      */
 
-    // metodo:
+    // método:
     public void imprime(Estudante estudante) { // recebendo uma copia de referencia de um objeto (apontam para o mesmo objeto).
         // estudante é uma variável que aponta para um objeto Estudante na memória.
         System.out.println("--------------------");
