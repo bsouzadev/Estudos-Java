@@ -1,0 +1,7 @@
+Coleções são estruturas utilizadas para armazenar e manipular grupos de objetos, e elas se enquadram em duas categorias: ordenados e sortidos.
+
+Ordenados: Mantêm uma ordem definida para os elementos, geralmente a ordem de inserção.
+
+Sortidos: Mantêm os elementos organizados conforme um critério de ordenação (alfabética, numérica ou definida por outro critério).
+
+Atenção: uma coleção pode ser ordenada e sortida ao mesmo tempo.
