@@ -26,6 +26,9 @@ public class Smartphone {
     }
 
     //Sobre escrevendo o equals de ‘Smartphone’ para ele não comparar mais a referência das variáveis, e sim um conteúdo (atributo) especifico.
+    //Getter + equals(): compara atributos específicos do objeto.
+    //Equals() sobrescrito: define o critério de igualdade dos próprios objetos para sabermos se eles são iguais.
+    //A finalidade de sobrescrever o equals(): é permitir que a sua classe defina o que significa dois objetos serem iguais.
 
     //Tem algumas regras para fazer isso:
     //Reflexivo: x.equals(x) tem que ser true para tudo que for diferente de null
@@ -47,4 +50,31 @@ public class Smartphone {
         return this.serialNumber != null && this.serialNumber.equals(smartphone.serialNumber);//Esse equals é o da string, pois serialNumber é uma! Então comparamos se o número do serial é igual.
 
     }
+
+    //Critério para sobrescrever hashCode:
+    //se x.equals(y) == true, então y.hashCode() tem que ser == x.hashCode() (retornar o mesmo numero).
+    //y.hashCode() == x.hashCode() não necessariamente o equals de y.equals(x) tem que ser true
+    //x.equals(y) == false, hashCode tem que ser diferente.
+    //y.hashCode() != x.hashCode() então x.equals(y) deverá ser falso.
+
+    @Override
+    public int hashCode() { //Retorna um número (int) associado ao objeto.
+        return serialNumber == null ? 0 : this.serialNumber.hashCode(); //como no equals o criterio foi o serial, aqui também deve ser.
+    }
+
+
+    // hashCode() retorna um número inteiro associado ao objeto.
+    // É utilizado para auxiliar na organização e localização de objetos
+    // em estruturas como HashSet e HashMap.
+
+    // REGRA:
+    // Se dois objetos são iguais pelo equals(), obrigatoriamente
+    // precisam possuir o mesmo hashCode().
+
+    // O contrário não é obrigatório:
+    // dois objetos podem ter o mesmo hashCode() e serem diferentes
+    // pelo equals() (colisão de hash).
+
+    // Ao sobrescrever equals(), também devemos sobrescrever hashCode(),
+    // utilizando os mesmos atributos como critério de igualdade.
 }
