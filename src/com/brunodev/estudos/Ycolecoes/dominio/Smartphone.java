@@ -77,4 +77,13 @@ public class Smartphone {
 
     // Ao sobrescrever equals(), também devemos sobrescrever hashCode(),
     // utilizando os mesmos atributos como critério de igualdade.
+
+
+    @Override
+    public String toString() {
+        return "Smartphone{" +
+                "serialNumber='" + serialNumber + '\'' +
+                ", marca='" + marca + '\'' +
+                '}';
+    }
 }
