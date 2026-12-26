@@ -38,7 +38,7 @@ public class Manga implements Comparable<Manga>{
         //}
 
         //Como o nosso critério de ordenação (id) é um Wrapper eles tem metodos que podemos utilizar, com isso o Long já implementou o compareTo e é um Comparable. Podemos reduzir o codigo acima para:
-        return this.Id.compareTo(manga.getId());
+        return this.nome.compareTo(manga.getNome());
 
         //Se estivessemos trabalhando com tipos primitivos não iriamos poder fazer isso, pois tipos primitivos não tem metodos.
         //Se quisessemos ordenar com base no preço precisariamos fazer da seguinte maneira:
